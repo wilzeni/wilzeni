@@ -2,7 +2,7 @@
 
 **Infrastructure & Networks Analyst** | Linux Systems & Infrastructure Automation
 
-[LinkedIn](https://www.linkedin.com/in/wilbertzeni/) · [GitHub](https://github.com/wilzeni)
+[LinkedIn](https://www.linkedin.com/in/wilbertzeni/) 
 
 ---
 
@@ -14,7 +14,7 @@ I'm interested in understanding how systems work beneath the abstraction layer a
 
 ## Technical stack
 
-`Linux` `Debian` `Rocky Linux` `Bash` `Python` `Ansible` `Docker`
+`Linux` `Bash` `Python` `Ansible` `Docker`
 
 `Git` `PowerShell` `Networking` `Squid` `Active Directory`
 
